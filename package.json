@@ -1,0 +1,25 @@
+{
+  "name": "playwright_automation_demotest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/singhashutosh200/Playwright_Automation_DemoTest.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/singhashutosh200/Playwright_Automation_DemoTest/issues"
+  },
+  "homepage": "https://github.com/singhashutosh200/Playwright_Automation_DemoTest#readme",
+  "dependencies": {
+    "@playwright/test": "^1.57.0",
+    "playwright": "^1.57.0"
+  }
+}
